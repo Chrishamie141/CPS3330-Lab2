@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TestApp2/TestApp2.csproj" />
+  <Project Path="ClassLibrary3.csproj" />
+</Solution>
